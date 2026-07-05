@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_royal_blue"
+    android:padding="16dp">
+
+    <!-- TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ADMIN DASHBOARD"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- USERS COUNT -->
+    <TextView
+        android:id="@+id/txtUsers"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Users: 0"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="6dp"/>
+
+    <!-- ALERT COUNT -->
+    <TextView
+        android:id="@+id/txtAlerts"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Alerts: 0"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- USER LIST -->
+    <ListView
+        android:id="@+id/listUsers"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        android:textAlignment="center" />
+
+    <!-- USERS BUTTON -->
+    <Button
+        android:id="@+id/navUsers"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Manage Users"
+        android:backgroundTint="#2563EB"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="10dp"/>
+
+    <!-- ALERTS BUTTON -->
+    <Button
+        android:id="@+id/navAlerts"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="View Alerts"
+        android:backgroundTint="#2563EB"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="10dp"/>
+
+    <!-- HISTORY BUTTON -->
+    <Button
+        android:id="@+id/navHistory"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="View History"
+        android:backgroundTint="#2563EB"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="10dp"/>
+
+    <!-- LOGOUT BUTTON -->
+    <Button
+        android:id="@+id/navLogout"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Logout"
+        android:backgroundTint="#FFFFFF"
+        android:textColor="#0D2C6B"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

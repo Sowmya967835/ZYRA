@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_royal_premium"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Shake Detection"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Shake your phone 3 times to trigger SOS"
+        android:textColor="#BBBBBB"
+        android:textSize="13sp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- SHAKE TOGGLE -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/ripple_bg"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_compass"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="@string/icon_desc"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Shake to SOS"
+                android:textColor="@android:color/black"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvShakeStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Active"
+                android:textColor="#00FF00"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <Switch
+            android:id="@+id/switchShakeLocal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleX="1.5"
+            android:scaleY="1.5"
+            android:padding="15dp"/>
+    </LinearLayout>
+
+    <!-- SHAKE COUNTER -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Shake count needed:"
+        android:textColor="#BBBBBB"
+        android:textSize="13sp"
+        android:layout_marginBottom="6dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3 shakes"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:background="@drawable/ripple_bg"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- LIVE SHAKE INDICATOR -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Live shake indicator:"
+        android:textColor="#BBBBBB"
+        android:textSize="13sp"
+        android:layout_marginBottom="6dp"/>
+
+    <TextView
+        android:id="@+id/tvShakeIndicator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No shake detected"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:gravity="center"
+        android:background="@drawable/ripple_bg"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- TEST BUTTON -->
+    <Button
+        android:id="@+id/btnTestShake"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Simulate Shake Test"
+        android:textSize="16sp"
+        android:backgroundTint="#6200EE"/>
+
+</LinearLayout>

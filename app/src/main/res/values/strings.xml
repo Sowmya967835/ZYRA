@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- APP -->
+    <string name="app_name">Zyra Secure</string>
+    <string name="zyra">Zyra Secure</string>
+    <string name="splash_tagline">Your Safety, Our Priority</string>
+
+    <!-- ROLE SELECTION -->
+    <string name="logo_desc">App Logo</string>
+    <string name="select_role">Select Your Role</string>
+    <string name="user">User</string>
+    <string name="admin">Admin</string>
+
+    <!-- ADMIN LOGIN -->
+    <string name="admin_title">Admin Login</string>
+    <string name="admin_login">Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+
+    <!-- SETTINGS -->
+    <string name="settings">Settings</string>
+    <string name="modes">Modes</string>
+    <string name="normal_mode">Normal Mode</string>
+    <string name="help">Help</string>
+    <string name="about">About Us</string>
+    <string name="logout">Logout</string>
+    <string name="icon_desc">icon</string>
+
+    <!-- SOS -->
+    <string name="sos_title">Smart SOS Monitoring</string>
+    <string name="status_active">Status: ACTIVE</string>
+    <string name="sos">SOS</string>
+    <string name="sos_button_desc">SOS Button</string>
+
+    <!-- DETECTION -->
+    <string name="voice_on">🎤 Voice Detection: ON</string>
+    <string name="gesture_on">✋ Gesture Detection: ON</string>
+    <string name="shake_on">📳 Shake Detection: ON</string>
+    <string name="voice_sos">Voice SOS 🎤</string>
+
+    <!-- DASHBOARD -->
+    <string name="zyra_dashboard">Zyra Dashboard</string>
+    <string name="dashboard_users_count">Users: %1$d</string>
+    <string name="dashboard_alerts_count">Alerts (unresolved): %1$d</string>
+    <string name="send_sos">Send SOS</string>
+    <string name="safety_map">Safety Map</string>
+    <string name="protection_mode">Protection Mode</string>
+    <string name="alert_history">Alert History</string>
+
+    <!-- CONTACTS -->
+    <string name="zyra_contacts">Zyra Contacts</string>
+    <string name="hint_name">Enter Name</string>
+    <string name="hint_phone">Enter Phone Number</string>
+    <string name="btn_save_contact">Save Contact</string>
+
+    <!-- PROTECTION MODE -->
+    <string name="zyra_protection_mode">Protection Mode</string>
+    <string name="start_siren">Start Siren</string>
+    <string name="stop_siren">Stop Siren</string>
+
+    <!-- VOICE ACTIVATION -->
+    <string name="voice_title">Voice Detection</string>
+    <string name="voice_subtitle">Say a keyword to trigger SOS automatically</string>
+    <string name="voice_enable_label">Enable Voice Detection</string>
+
+    <!-- Status labels -->
+    <string name="voice_status_off">Voice detection OFF</string>
+    <string name="voice_status_listening">Listening for keywords…</string>
+    <string name="voice_status_hearing">Hearing speech…</string>
+    <string name="voice_status_processing">Processing…</string>
+
+    <!-- Keywords card -->
+    <string name="voice_keywords_title">SOS Keywords</string>
+    <string name="voice_keywords_loading">Loading…</string>
+    <string name="voice_keywords_hint">Say any of these words clearly to trigger SOS</string>
+
+    <!-- Mic test card -->
+    <string name="voice_mic_test_title">Microphone Test</string>
+    <string name="voice_mic_test_hint">Press the button and speak — this will NOT trigger SOS</string>
+    <string name="voice_btn_test">Test Microphone</string>
+    <string name="voice_testing_mic">Testing mic — speak now…</string>
+
+    <!-- Info card -->
+    <string name="voice_info_title">How it works</string>
+    <string name="voice_info_body">• Voice detection runs while this screen is open\n• Enable it in ProtectionService for background detection\n• Microphone permission is required\n• Works best in quiet environments</string>
+
+    <!-- Dynamic text (placeholders — used with getString()) -->
+    <string name="voice_heard_format">Heard: \"%1$s\"</string>
+    <string name="voice_sos_triggered_format">SOS triggered via voice: \"%1$s\"</string>
+    <string name="voice_test_result_format">Mic test heard: \"%1$s\"</string>
+    <string name="voice_test_error_format">Mic test error (code %1$d) — try again</string>
+
+    <!-- One-word results -->
+    <string name="voice_test_nothing_heard">Mic test: nothing heard</string>
+    <string name="voice_sos_toast">SOS triggered!</string>
+    <string name="voice_permission_denied">Microphone permission is required for voice detection</string>
+    <string name="voice_recognition_unavailable">Speech recognition not available on this device</string>
+
+    <!-- HELP SCREEN -->
+    <string name="help_icon_description">Help icon</string>
+    <string name="how_to_use_title">How to Use</string>
+    <string name="step_1_label">1.</string>
+    <string name="step_1_text">Tap the SOS button immediately during an emergency to alert your contacts.</string>
+    <string name="step_2_label">2.</string>
+    <string name="step_2_text">Use Live Tracking to share your real-time location with emergency contacts.</string>
+    <string name="step_3_label">3.</string>
+    <string name="step_3_text">Use Voice Command and say \"Help\" or \"SOS\" to trigger an alert hands-free.</string>
+    <string name="step_4_label">4.</string>
+    <string name="step_4_text">Activate the Siren to draw attention in dangerous situations.</string>
+    <string name="step_5_label">5.</string>
+    <string name="step_5_text">Keep the app running in the background for continuous protection.</string>
+    <string name="solutions_title">Solutions for Issues</string>
+    <string name="bullet">•</string>
+    <string name="issue_1_text">Ensure location permission is turned ON in your phone settings.</string>
+    <string name="issue_2_text">Check your internet connection — alerts require an active network.</string>
+    <string name="issue_3_text">Restart the app if any feature is unresponsive or behaving unexpectedly.</string>
+    <string name="issue_4_text">For any persistent problem, tap Contact Support below.</string>
+    <string name="contact_support">Contact Support</string>
+
+    <!-- AUTHENTICATION -->
+    <string name="back">Back</string>
+    <string name="create_account">Create Account</string>
+    <string name="signup_subtitle">Sign up to stay protected</string>
+    <string name="hint_mobile">Mobile Number</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="login">Login</string>
+    <string name="icon_shield_desc">Zyra Secure shield</string>
+    <string name="icon_phone_desc">Phone icon</string>
+    <string name="icon_lock_desc">Lock icon</string>
+    <string name="icon_eye_desc">Toggle password visibility</string>
+
+</resources>
